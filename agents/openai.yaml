@@ -1,0 +1,4 @@
+interface:
+  display_name: "FCU iLearn Automation"
+  short_description: "Check FCU course updates, deadlines and reading progress"
+  default_prompt: "Use $fcu-ilearn-automation to check my current iLearn courses and coursework."
