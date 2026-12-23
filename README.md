@@ -16,7 +16,7 @@
 
 ## 安裝
 
-需求：Python 3.10+、Git、[agent-browser](https://github.com/vercel-labs/agent-browser)。以下是 macOS / Linux 的安裝方式（Windows 請依環境調整 Python 路徑與 Codex Skill 目錄）。
+需求：Python 3.10+、Git、[agent-browser](https://github.com/vercel-labs/agent-browser)（目前實測版本 0.41.2）。以下是 macOS / Linux 的安裝方式（Windows 請依環境調整 Python 路徑與 Codex Skill 目錄）。
 
 ```bash
 npm install -g agent-browser
